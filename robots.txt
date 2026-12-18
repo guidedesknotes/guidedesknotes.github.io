@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guidedesknotes.github.io/sitemap.xml
